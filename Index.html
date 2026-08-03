@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Sound</title>
+    <style>
+        html, body { width: 100%; height: 100%; margin: 0; background: #000; cursor: pointer; }
+    </style>
+</head>
+<body>
+
+<script>
+    const audio = new Audio('challenge_complete_uHsY1YS.mp3');
+    let played = false;
+
+    document.addEventListener('click', () => {
+        if (!played) {
+            audio.play().then(() => { played = true; });
+        }
+    });
+</script>
+
+</body>
+</html>
